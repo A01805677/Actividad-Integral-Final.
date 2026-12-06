@@ -41,8 +41,5 @@ int main() {
             objetivo = par.first;
         }
     }
-
-    cout << "\nPosible objetivo de DDoS: " << objetivo << " con " << max_cercanos << " accesos cercanos.\n";
-
     return 0;
 }
